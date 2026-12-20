@@ -1,11 +1,14 @@
-### Nicolas Sans · Ingénieur DevOps & Fullstack
+# Nicolas Sans
 
-Je conçois, déploie et exploite des plateformes applicatives, de la CI/CD jusqu'au serveur, sur des infrastructures européennes.
+DevOps & Fullstack Engineer based in Nantes, France.
+I design, deploy, and operate production platforms on European infrastructure - from CI/CD pipelines to bare-metal Kubernetes.
 
-- 🛠 **Au quotidien** : cluster Kubernetes haute disponibilité sur serveurs dédiés (Talos, ArgoCD, Cilium, Vault, CloudNativePG, Rook-Ceph)
-- 🚀 **En freelance** : mise en production, migration cloud, CI/CD, observabilité, maintenance
-- 🦀 **Côté code** : TypeScript et Rust
+**Infrastructure**: Bare-metal HA Kubernetes (Talos, ArgoCD, Cilium, Vault, CloudNativePG, Rook-Ceph), Terraform, Ansible, Prometheus, Grafana, Cloudflare
 
-![Stack](https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,githubactions,prometheus,grafana,postgres,rabbitmq,cloudflare,ts,rust,react,nextjs,bun)
+**Code**: TypeScript, Rust, React, TanStack Start, PostgreSQL
 
-📫 [nikho.dev](https://nikho.dev) · [Malt](https://www.malt.fr/profile/nicolassans) · [LinkedIn](https://linkedin.com/in/nicosans/)
+**Freelance**: Production readiness, cloud & sovereign migrations, CI/CD, observability, maintenance
+
+---
+
+https://nikho.dev · [Malt](https://www.malt.fr/profile/nicolassans) · [LinkedIn](https://linkedin.com/in/nicosans/)
